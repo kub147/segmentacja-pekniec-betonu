@@ -1,0 +1,7 @@
+__pycache__/
+*.pt
+*.tmp
+Conglomerate*/
+.idea/
+.DS_Store
+*.pdf
