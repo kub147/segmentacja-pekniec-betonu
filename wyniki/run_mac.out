@@ -1,0 +1,45 @@
+17:32:22 === segformer_pretrained | mps | 13.7M parametrow | train 7645 val 1643 test 1627
+17:42:26 epoka 1/20 strata 0.918/0.767 val IoU 0.4810 F1 0.6496 | 553s + przerwy 0s | temp fair | bateria 53% AC
+17:53:15 epoka 2/20 strata 0.462/0.586 val IoU 0.5238 F1 0.6875 | 579s + przerwy 0s | temp fair | bateria 66% AC
+18:03:28 epoka 3/20 strata 0.408/0.561 val IoU 0.5456 F1 0.7060 | 547s + przerwy 0s | temp fair | bateria 76% AC
+18:13:17 epoka 4/20 strata 0.393/0.560 val IoU 0.5485 F1 0.7085 | 522s + przerwy 0s | temp fair | bateria 84% AC
+18:23:22 epoka 5/20 strata 0.384/0.540 val IoU 0.5524 F1 0.7116 | 536s + przerwy 0s | temp fair | bateria 91% AC
+18:33:23 epoka 6/20 strata 0.376/0.528 val IoU 0.5516 F1 0.7110 | 535s + przerwy 0s | temp fair | bateria 95% AC
+18:42:51 epoka 7/20 strata 0.370/0.521 val IoU 0.5638 F1 0.7211 | 503s + przerwy 0s | temp fair | bateria 97% AC
+18:52:17 epoka 8/20 strata 0.365/0.532 val IoU 0.5626 F1 0.7201 | 501s + przerwy 0s | temp fair | bateria 99% AC
+19:01:55 epoka 9/20 strata 0.355/0.533 val IoU 0.5622 F1 0.7198 | 512s + przerwy 0s | temp fair | bateria 100% AC
+19:11:50 epoka 10/20 strata 0.352/0.531 val IoU 0.5576 F1 0.7160 | 529s + przerwy 0s | temp fair | bateria 100% AC
+19:21:14 epoka 11/20 strata 0.343/0.530 val IoU 0.5714 F1 0.7272 | 499s + przerwy 0s | temp fair | bateria 100% AC
+19:30:29 epoka 12/20 strata 0.337/0.528 val IoU 0.5711 F1 0.7270 | 492s + przerwy 0s | temp fair | bateria 100% AC
+19:39:55 epoka 13/20 strata 0.330/0.514 val IoU 0.5733 F1 0.7288 | 501s + przerwy 0s | temp fair | bateria 100% AC
+19:49:21 epoka 14/20 strata 0.325/0.507 val IoU 0.5787 F1 0.7331 | 501s + przerwy 0s | temp fair | bateria 100% AC
+19:59:38 epoka 15/20 strata 0.318/0.515 val IoU 0.5743 F1 0.7296 | 551s + przerwy 0s | temp fair | bateria 100% AC
+20:09:26 epoka 16/20 strata 0.317/0.516 val IoU 0.5742 F1 0.7295 | 519s + przerwy 0s | temp fair | bateria 100% AC
+20:19:06 epoka 17/20 strata 0.315/0.507 val IoU 0.5775 F1 0.7321 | 516s + przerwy 0s | temp fair | bateria 100% AC
+20:28:25 epoka 18/20 strata 0.312/0.512 val IoU 0.5755 F1 0.7306 | 494s + przerwy 0s | temp fair | bateria 100% AC
+20:37:53 epoka 19/20 strata 0.309/0.504 val IoU 0.5796 F1 0.7339 | 498s + przerwy 0s | temp fair | bateria 100% AC
+20:50:36 epoka 20/20 strata 0.309/0.507 val IoU 0.5781 F1 0.7326 | 682s + przerwy 0s | temp fair | bateria 100% AC
+20:51:29 === KONIEC segformer_pretrained: test IoU 0.5675 F1 0.7241 P 0.6955 R 0.7551 (epoka 19)
+20:51:33 === segformer_scratch | mps | 13.7M parametrow | train 7645 val 1643 test 1627
+21:04:04 epoka 1/20 strata 1.011/0.814 val IoU 0.4197 F1 0.5913 | 694s + przerwy 0s | temp fair | bateria 100% AC
+21:13:59 epoka 2/20 strata 0.588/0.730 val IoU 0.4622 F1 0.6322 | 528s + przerwy 0s | temp fair | bateria 100% AC
+21:23:19 epoka 3/20 strata 0.496/0.635 val IoU 0.4978 F1 0.6647 | 493s + przerwy 0s | temp fair | bateria 100% AC
+21:32:27 epoka 4/20 strata 0.465/0.598 val IoU 0.5074 F1 0.6732 | 485s + przerwy 0s | temp fair | bateria 100% AC
+21:41:28 epoka 5/20 strata 0.445/0.587 val IoU 0.5287 F1 0.6917 | 473s + przerwy 0s | temp fair | bateria 100% AC
+21:51:13 epoka 6/20 strata 0.437/0.577 val IoU 0.5198 F1 0.6841 | 520s + przerwy 0s | temp fair | bateria 100% AC
+22:00:58 epoka 7/20 strata 0.428/0.572 val IoU 0.5317 F1 0.6943 | 521s + przerwy 0s | temp fair | bateria 100% AC
+22:10:07 epoka 8/20 strata 0.422/0.574 val IoU 0.5313 F1 0.6940 | 484s + przerwy 0s | temp fair | bateria 100% AC
+22:19:27 epoka 9/20 strata 0.410/0.570 val IoU 0.5353 F1 0.6973 | 494s + przerwy 0s | temp fair | bateria 100% AC
+22:29:23 epoka 10/20 strata 0.408/0.554 val IoU 0.5374 F1 0.6991 | 530s + przerwy 0s | temp fair | bateria 100% AC
+22:38:56 epoka 11/20 strata 0.401/0.563 val IoU 0.5500 F1 0.7097 | 509s + przerwy 0s | temp fair | bateria 100% AC
+22:48:20 epoka 12/20 strata 0.396/0.563 val IoU 0.5515 F1 0.7109 | 502s + przerwy 0s | temp fair | bateria 100% AC
+22:57:22 epoka 13/20 strata 0.393/0.554 val IoU 0.5477 F1 0.7077 | 479s + przerwy 0s | temp fair | bateria 100% AC
+23:06:12 epoka 14/20 strata 0.389/0.553 val IoU 0.5444 F1 0.7050 | 467s + przerwy 0s | temp fair | bateria 100% AC
+23:14:57 epoka 15/20 strata 0.385/0.545 val IoU 0.5494 F1 0.7091 | 463s + przerwy 0s | temp fair | bateria 100% AC
+23:23:42 epoka 16/20 strata 0.384/0.552 val IoU 0.5527 F1 0.7119 | 462s + przerwy 0s | temp fair | bateria 100% AC
+23:32:31 epoka 17/20 strata 0.380/0.548 val IoU 0.5522 F1 0.7115 | 465s + przerwy 0s | temp fair | bateria 100% AC
+23:41:28 epoka 18/20 strata 0.379/0.546 val IoU 0.5540 F1 0.7130 | 474s + przerwy 0s | temp fair | bateria 100% AC
+23:50:35 epoka 19/20 strata 0.376/0.544 val IoU 0.5553 F1 0.7141 | 482s + przerwy 0s | temp fair | bateria 100% AC
+23:59:33 epoka 20/20 strata 0.377/0.544 val IoU 0.5557 F1 0.7144 | 476s + przerwy 0s | temp fair | bateria 100% AC
+00:00:15 === KONIEC segformer_scratch: test IoU 0.5259 F1 0.6893 P 0.6644 R 0.7162 (epoka 20)
+00:00:16 KONIEC CALOSCI rc=0

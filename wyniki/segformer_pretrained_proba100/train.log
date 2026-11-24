@@ -1,0 +1,4 @@
+17:29:24 === segformer_pretrained_proba100 | mps | 13.7M parametrow | train 100 val 100 test 100
+17:30:00 epoka 1/2 strata 1.560/1.289 val IoU 0.2007 F1 0.3342 | 21s + przerwy 0s | temp nominal | bateria 36% AC
+17:30:30 epoka 2/2 strata 1.402/1.185 val IoU 0.2591 F1 0.4116 | 17s + przerwy 0s | temp nominal | bateria 37% AC
+17:30:43 === KONIEC segformer_pretrained_proba100: test IoU 0.2400 F1 0.3871 P 0.2683 R 0.6947 (epoka 2)

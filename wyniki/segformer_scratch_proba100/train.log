@@ -1,0 +1,4 @@
+17:30:48 === segformer_scratch_proba100 | mps | 13.7M parametrow | train 100 val 100 test 100
+17:31:19 epoka 1/2 strata 1.559/1.438 val IoU 0.0874 F1 0.1608 | 17s + przerwy 0s | temp nominal | bateria 38% AC
+17:31:50 epoka 2/2 strata 1.411/1.160 val IoU 0.2050 F1 0.3402 | 17s + przerwy 0s | temp nominal | bateria 39% AC
+17:32:03 === KONIEC segformer_scratch_proba100: test IoU 0.1553 F1 0.2688 P 0.1743 R 0.5870 (epoka 2)
