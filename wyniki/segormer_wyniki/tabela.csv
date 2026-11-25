@@ -1,0 +1,3 @@
+architektura,wagi,najlepsza_epoka,val_iou,test_iou,test_f1,test_precision,test_recall,puste_zdjecia,puste_z_falszywym_alarmem
+SegFormer,ImageNet,19,0.5796,0.5675,0.7241,0.6955,0.7551,200,15
+SegFormer,od zera,20,0.5557,0.5259,0.6893,0.6644,0.7162,200,74
