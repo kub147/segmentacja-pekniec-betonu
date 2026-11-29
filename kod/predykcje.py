@@ -23,10 +23,15 @@ def main():
     ap.add_argument("--data", required=True)
     ap.add_argument("--ref", default="segformer_pretrained")
     ap.add_argument("--n", type=int, default=3)
+    # DeepLab z seedem 43: wyniki deeplab_* z seedem 42 sa wykluczone (patrz WYKLUCZONE w wykresy.py)
+    ap.add_argument("--modele", default="unet_pretrained,unet_scratch,deeplab_pretrained_seed43,deeplab_scratch_seed43,"
+                                        "segformer_pretrained,segformer_scratch")
     a = ap.parse_args()
     dev = C.get_device()
-    runs = [d for d in sorted(W.iterdir()) if d.name.split("_")[0] in ("unet", "deeplab", "segformer")
-            and len(d.name.split("_")) == 2 and (d / "metrics.json").exists()]
+    runs = [W / n.strip() for n in a.modele.split(",") if n.strip()]
+    brak = [d.name for d in runs if not (d / "best.pt").exists()]
+    if brak:
+        raise SystemExit(f"Brak best.pt w: {', '.join(brak)}")
     models = []
     for d in runs:
         m = C.build_model(d.name.split("_")[0], False).to(dev).eval()

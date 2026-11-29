@@ -1,0 +1,7 @@
+architektura,wagi,liczba_seedow,seedy,test_iou,test_f1,test_precision,test_recall,test_iou_min,test_iou_max,puste_z_falszywym_alarmem_srednio
+U-Net,ImageNet,2,42 43,0.5696,0.7258,0.6984,0.7555,0.5680,0.5713,17.0
+U-Net,od zera,2,42 43,0.5359,0.6979,0.6752,0.7222,0.5343,0.5376,59.5
+DeepLabV3+,ImageNet,2,42 43,0.5667,0.7234,0.6932,0.7565,0.5655,0.5679,17.0
+DeepLabV3+,od zera,2,42 43,0.5299,0.6927,0.6639,0.7243,0.5297,0.5301,59.5
+SegFormer,ImageNet,2,42 43,0.5696,0.7258,0.6978,0.7560,0.5675,0.5716,15.0
+SegFormer,od zera,2,42 43,0.5321,0.6946,0.6716,0.7193,0.5259,0.5384,59.0

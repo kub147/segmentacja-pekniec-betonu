@@ -1,0 +1,24 @@
+00:43:45 === unet_pretrained_seed43 | cuda | 24.4M parametrow | train 7645 val 1643 test 1627
+00:44:53 epoka 1/20 strata 1.104/0.723 val IoU 0.4785 F1 0.6473 | 58s + przerwy 0s | temp nominal | bateria 100% AC
+00:45:59 epoka 2/20 strata 0.479/0.564 val IoU 0.5230 F1 0.6868 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:47:05 epoka 3/20 strata 0.412/0.538 val IoU 0.5548 F1 0.7136 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:48:10 epoka 4/20 strata 0.399/0.535 val IoU 0.5449 F1 0.7054 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:49:16 epoka 5/20 strata 0.389/0.535 val IoU 0.5372 F1 0.6989 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:50:23 epoka 6/20 strata 0.383/0.538 val IoU 0.5537 F1 0.7128 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:51:29 epoka 7/20 strata 0.378/0.516 val IoU 0.5640 F1 0.7212 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:52:36 epoka 8/20 strata 0.376/0.548 val IoU 0.5463 F1 0.7066 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:53:42 epoka 9/20 strata 0.369/0.517 val IoU 0.5636 F1 0.7209 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:54:49 epoka 10/20 strata 0.364/0.539 val IoU 0.5594 F1 0.7175 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:55:55 epoka 11/20 strata 0.363/0.526 val IoU 0.5621 F1 0.7196 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:57:02 epoka 12/20 strata 0.358/0.526 val IoU 0.5625 F1 0.7200 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:58:09 epoka 13/20 strata 0.354/0.531 val IoU 0.5613 F1 0.7190 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:59:16 epoka 14/20 strata 0.352/0.515 val IoU 0.5696 F1 0.7258 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+01:00:23 epoka 15/20 strata 0.348/0.511 val IoU 0.5723 F1 0.7280 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+01:01:30 epoka 16/20 strata 0.347/0.504 val IoU 0.5799 F1 0.7341 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+01:02:37 epoka 17/20 strata 0.342/0.504 val IoU 0.5813 F1 0.7352 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+01:03:44 epoka 18/20 strata 0.342/0.513 val IoU 0.5765 F1 0.7314 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+11:17:15 wznawiam od epoki 19
+11:17:15 === unet_pretrained_seed43 | cuda | 24.4M parametrow | train 7645 val 1643 test 1627
+11:18:23 epoka 19/20 strata 0.340/0.510 val IoU 0.5778 F1 0.7324 | 58s + przerwy 0s | temp nominal | bateria 100% AC
+11:19:30 epoka 20/20 strata 0.339/0.513 val IoU 0.5773 F1 0.7320 | 58s + przerwy 0s | temp nominal | bateria 100% AC
+11:19:39 === KONIEC unet_pretrained_seed43: test IoU 0.5713 F1 0.7272 P 0.7014 R 0.7549 (epoka 17)

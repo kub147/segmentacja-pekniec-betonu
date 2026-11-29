@@ -1,0 +1,22 @@
+{
+  "seed": 42,
+  "size": 320,
+  "epochs": 20,
+  "batch": 16,
+  "lr": 0.0002,
+  "weight_decay": 0.01,
+  "warmup_epochs": 1,
+  "grad_clip": 1.0,
+  "optimizer": "AdamW",
+  "schedule": "warmup + cosine",
+  "loss": "BCE + Dice",
+  "augmentation": "flip H/V, obrot 90, jasnosc/kontrast",
+  "threshold": 0.5,
+  "arch": "unet",
+  "init": "pretrained",
+  "limit": 0,
+  "params": 24436369,
+  "device": "cuda",
+  "host": "Windows-11-10.0.26200-SP0",
+  "torch": "2.14.1+cu126"
+}

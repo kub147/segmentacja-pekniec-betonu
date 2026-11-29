@@ -1,5 +1,13 @@
-architektura,wagi,najlepsza_epoka,val_iou,test_iou,test_f1,test_precision,test_recall,puste_zdjecia,puste_z_falszywym_alarmem
-DeepLabV3+,ImageNet,17,0.5683,0.5541,0.7131,0.7048,0.7215,200,12
-DeepLabV3+,od zera,18,0.5420,0.5266,0.6899,0.6815,0.6984,200,19
-SegFormer,ImageNet,19,0.5796,0.5675,0.7241,0.6955,0.7551,200,15
-SegFormer,od zera,20,0.5557,0.5259,0.6893,0.6644,0.7162,200,74
+architektura,wagi,seed,najlepsza_epoka,val_iou,test_iou,test_f1,test_precision,test_recall,puste_zdjecia,puste_z_falszywym_alarmem
+U-Net,ImageNet,42,18,0.5746,0.5680,0.7245,0.6955,0.7560,200,14
+U-Net,ImageNet,43,17,0.5813,0.5713,0.7272,0.7014,0.7549,200,20
+U-Net,od zera,42,18,0.5613,0.5343,0.6964,0.6693,0.7259,200,55
+U-Net,od zera,43,17,0.5613,0.5376,0.6993,0.6810,0.7186,200,64
+DeepLabV3+,ImageNet,42,18,0.5769,0.5655,0.7225,0.6888,0.7596,200,18
+DeepLabV3+,ImageNet,43,16,0.5829,0.5679,0.7244,0.6976,0.7534,200,16
+DeepLabV3+,od zera,42,19,0.5560,0.5301,0.6929,0.6654,0.7228,200,64
+DeepLabV3+,od zera,43,17,0.5598,0.5297,0.6926,0.6623,0.7257,200,55
+SegFormer,ImageNet,42,19,0.5796,0.5675,0.7241,0.6955,0.7551,200,15
+SegFormer,ImageNet,43,16,0.5863,0.5716,0.7274,0.7001,0.7570,200,15
+SegFormer,od zera,42,20,0.5557,0.5259,0.6893,0.6644,0.7162,200,74
+SegFormer,od zera,43,16,0.5623,0.5384,0.6999,0.6787,0.7224,200,44

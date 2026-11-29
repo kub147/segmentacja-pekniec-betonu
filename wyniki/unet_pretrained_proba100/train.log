@@ -1,0 +1,4 @@
+23:26:57 === unet_pretrained_proba100 | cuda | 24.4M parametrow | train 100 val 100 test 100
+23:27:05 epoka 1/1 strata 1.856/2.226 val IoU 0.0403 F1 0.0775 | 4s + przerwy 0s | temp nominal | bateria 100% AC
+23:27:07 === KONIEC unet_pretrained_proba100: test IoU 0.0357 F1 0.0690 P 0.0358 R 0.9677 (epoka 1)
+23:49:34 unet_pretrained_proba100: juz skonczone, pomijam

@@ -1,0 +1,22 @@
+00:17:35 === unet_scratch | cuda | 24.4M parametrow | train 7645 val 1643 test 1627
+00:18:41 epoka 1/20 strata 1.311/1.094 val IoU 0.1789 F1 0.3035 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:19:46 epoka 2/20 strata 0.665/0.682 val IoU 0.4474 F1 0.6182 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:20:52 epoka 3/20 strata 0.496/0.599 val IoU 0.4997 F1 0.6664 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:21:58 epoka 4/20 strata 0.455/0.567 val IoU 0.5213 F1 0.6853 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:23:04 epoka 5/20 strata 0.431/0.568 val IoU 0.5320 F1 0.6945 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:24:10 epoka 6/20 strata 0.428/0.552 val IoU 0.5243 F1 0.6879 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:25:16 epoka 7/20 strata 0.418/0.561 val IoU 0.5345 F1 0.6966 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:26:22 epoka 8/20 strata 0.407/0.558 val IoU 0.5361 F1 0.6980 | 56s + przerwy 0s | temp nominal | bateria 100% AC
+00:27:28 epoka 9/20 strata 0.404/0.539 val IoU 0.5484 F1 0.7083 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:28:34 epoka 10/20 strata 0.398/0.544 val IoU 0.5437 F1 0.7044 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:29:39 epoka 11/20 strata 0.394/0.546 val IoU 0.5467 F1 0.7069 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:30:47 epoka 12/20 strata 0.388/0.533 val IoU 0.5535 F1 0.7125 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:31:53 epoka 13/20 strata 0.386/0.539 val IoU 0.5503 F1 0.7099 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:33:00 epoka 14/20 strata 0.382/0.531 val IoU 0.5579 F1 0.7162 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:34:05 epoka 15/20 strata 0.377/0.527 val IoU 0.5576 F1 0.7159 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:35:11 epoka 16/20 strata 0.376/0.529 val IoU 0.5571 F1 0.7155 | 56s + przerwy 0s | temp nominal | bateria 100% AC
+00:36:17 epoka 17/20 strata 0.374/0.531 val IoU 0.5549 F1 0.7137 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:37:23 epoka 18/20 strata 0.373/0.523 val IoU 0.5613 F1 0.7190 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:38:28 epoka 19/20 strata 0.372/0.523 val IoU 0.5608 F1 0.7186 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:39:34 epoka 20/20 strata 0.371/0.522 val IoU 0.5608 F1 0.7186 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:39:43 === KONIEC unet_scratch: test IoU 0.5343 F1 0.6964 P 0.6693 R 0.7259 (epoka 18)

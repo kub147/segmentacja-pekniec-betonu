@@ -1,0 +1,24 @@
+23:50:19 === unet_pretrained | cuda | 24.4M parametrow | train 7645 val 1643 test 1627
+23:51:27 epoka 1/20 strata 1.273/0.859 val IoU 0.4530 F1 0.6235 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+23:52:33 epoka 2/20 strata 0.538/0.591 val IoU 0.5203 F1 0.6845 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+23:53:39 epoka 3/20 strata 0.423/0.526 val IoU 0.5498 F1 0.7095 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+23:54:45 epoka 4/20 strata 0.402/0.533 val IoU 0.5474 F1 0.7075 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+23:55:51 epoka 5/20 strata 0.389/0.540 val IoU 0.5488 F1 0.7086 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+23:56:58 epoka 6/20 strata 0.385/0.526 val IoU 0.5493 F1 0.7091 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+23:58:04 epoka 7/20 strata 0.381/0.543 val IoU 0.5428 F1 0.7037 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+23:59:12 epoka 8/20 strata 0.376/0.532 val IoU 0.5652 F1 0.7222 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:00:19 epoka 9/20 strata 0.369/0.522 val IoU 0.5575 F1 0.7159 | 58s + przerwy 0s | temp nominal | bateria 100% AC
+00:01:25 epoka 10/20 strata 0.366/0.512 val IoU 0.5602 F1 0.7181 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:02:32 epoka 11/20 strata 0.362/0.528 val IoU 0.5564 F1 0.7150 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:03:38 epoka 12/20 strata 0.358/0.516 val IoU 0.5679 F1 0.7244 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:04:45 epoka 13/20 strata 0.355/0.519 val IoU 0.5597 F1 0.7177 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:05:51 epoka 14/20 strata 0.350/0.525 val IoU 0.5658 F1 0.7227 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:06:58 epoka 15/20 strata 0.346/0.511 val IoU 0.5714 F1 0.7273 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+00:08:04 epoka 16/20 strata 0.345/0.523 val IoU 0.5670 F1 0.7237 | 57s + przerwy 0s | temp nominal | bateria 100% AC
+--:--:-- epoka 17/20 strata 0.342/0.514 val IoU 0.5720 F1 0.7277 | (dopisane z log.csv: awaria zapisu last.pt, Windows zablokowal plik; epoka 16 w log.csv odtworzona z last.pt, train_s ~57)
+00:13:50 wznawiam od epoki 18
+00:13:50 === unet_pretrained | cuda | 24.4M parametrow | train 7645 val 1643 test 1627
+00:15:03 epoka 18/20 strata 0.342/0.513 val IoU 0.5746 F1 0.7298 | 62s + przerwy 0s | temp nominal | bateria 100% AC
+00:16:12 epoka 19/20 strata 0.340/0.510 val IoU 0.5743 F1 0.7296 | 60s + przerwy 0s | temp nominal | bateria 100% AC
+00:17:20 epoka 20/20 strata 0.340/0.511 val IoU 0.5730 F1 0.7285 | 59s + przerwy 0s | temp nominal | bateria 100% AC
+00:17:30 === KONIEC unet_pretrained: test IoU 0.5680 F1 0.7245 P 0.6955 R 0.7560 (epoka 18)

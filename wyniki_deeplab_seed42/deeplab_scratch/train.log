@@ -1,0 +1,22 @@
+13:40:08 === deeplab_scratch | cuda | 22.4M parametrow | train 7645 val 1643 test 1627
+13:41:06 epoka 1/20 strata 1.099/0.853 val IoU 0.3674 F1 0.5374 | 48s + przerwy 0s | temp nominal | bateria 100% AC
+13:42:04 epoka 2/20 strata 0.596/0.710 val IoU 0.4503 F1 0.6210 | 48s + przerwy 0s | temp nominal | bateria 100% AC
+13:43:02 epoka 3/20 strata 0.502/0.628 val IoU 0.4878 F1 0.6558 | 49s + przerwy 0s | temp nominal | bateria 100% AC
+13:44:00 epoka 4/20 strata 0.469/0.623 val IoU 0.5089 F1 0.6745 | 48s + przerwy 0s | temp nominal | bateria 100% AC
+13:44:57 epoka 5/20 strata 0.447/0.588 val IoU 0.5125 F1 0.6777 | 48s + przerwy 0s | temp nominal | bateria 100% AC
+13:45:54 epoka 6/20 strata 0.443/0.585 val IoU 0.5174 F1 0.6820 | 48s + przerwy 0s | temp nominal | bateria 100% AC
+13:46:51 epoka 7/20 strata 0.431/0.583 val IoU 0.5221 F1 0.6860 | 47s + przerwy 0s | temp nominal | bateria 100% AC
+13:47:48 epoka 8/20 strata 0.424/0.565 val IoU 0.5299 F1 0.6928 | 48s + przerwy 0s | temp nominal | bateria 100% AC
+13:48:45 epoka 9/20 strata 0.414/0.567 val IoU 0.5322 F1 0.6947 | 47s + przerwy 0s | temp nominal | bateria 100% AC
+13:49:42 epoka 10/20 strata 0.409/0.563 val IoU 0.5315 F1 0.6941 | 47s + przerwy 0s | temp nominal | bateria 100% AC
+13:50:39 epoka 11/20 strata 0.407/0.557 val IoU 0.5435 F1 0.7042 | 47s + przerwy 0s | temp nominal | bateria 100% AC
+13:51:37 epoka 12/20 strata 0.400/0.550 val IoU 0.5474 F1 0.7075 | 48s + przerwy 0s | temp nominal | bateria 100% AC
+13:52:34 epoka 13/20 strata 0.397/0.548 val IoU 0.5438 F1 0.7045 | 48s + przerwy 0s | temp nominal | bateria 100% AC
+13:53:31 epoka 14/20 strata 0.392/0.551 val IoU 0.5470 F1 0.7071 | 48s + przerwy 0s | temp nominal | bateria 100% AC
+13:54:28 epoka 15/20 strata 0.388/0.545 val IoU 0.5510 F1 0.7105 | 48s + przerwy 0s | temp nominal | bateria 100% AC
+13:55:25 epoka 16/20 strata 0.388/0.543 val IoU 0.5530 F1 0.7122 | 48s + przerwy 0s | temp nominal | bateria 100% AC
+13:56:23 epoka 17/20 strata 0.383/0.545 val IoU 0.5506 F1 0.7102 | 48s + przerwy 0s | temp nominal | bateria 100% AC
+13:57:20 epoka 18/20 strata 0.384/0.540 val IoU 0.5556 F1 0.7143 | 48s + przerwy 0s | temp nominal | bateria 100% AC
+13:58:17 epoka 19/20 strata 0.381/0.539 val IoU 0.5560 F1 0.7147 | 47s + przerwy 0s | temp nominal | bateria 100% AC
+13:59:14 epoka 20/20 strata 0.381/0.538 val IoU 0.5557 F1 0.7144 | 47s + przerwy 0s | temp nominal | bateria 100% AC
+13:59:23 === KONIEC deeplab_scratch: test IoU 0.5301 F1 0.6929 P 0.6654 R 0.7228 (epoka 19)

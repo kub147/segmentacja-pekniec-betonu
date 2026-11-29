@@ -118,7 +118,14 @@ def main():
             torch.save(model.state_dict(), out / "best.pt")
         torch.save(dict(model=model.state_dict(), opt=opt.state_dict(), sched=sched.state_dict(), epoch=ep, best=best,
                         best_ep=best_ep), out / "last.tmp")
-        (out / "last.tmp").replace(ck)
+        for _try in range(60):  # Windows: antywirus potrafi chwilowo zablokowac plik
+            try:
+                (out / "last.tmp").replace(ck)
+                break
+            except PermissionError:
+                if _try == 59:
+                    raise
+                time.sleep(5)
         ac, pct = battery()
         log(f"epoka {ep + 1}/{a.epochs} strata {row['train_loss']:.3f}/{v['loss']:.3f} val IoU {v['iou']:.4f} F1 {v['f1']:.4f} "
             f"| {t_tr:.0f}s + przerwy {pause:.0f}s | temp {NAMES[thermal_state()]} | bateria {pct}%{' AC' if ac else ''}")

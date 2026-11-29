@@ -1,0 +1,22 @@
+12:19:33 === segformer_pretrained_seed43 | cuda | 13.7M parametrow | train 7645 val 1643 test 1627
+12:20:45 epoka 1/20 strata 0.844/0.683 val IoU 0.4913 F1 0.6589 | 61s + przerwy 0s | temp nominal | bateria 100% AC
+12:21:52 epoka 2/20 strata 0.457/0.556 val IoU 0.5312 F1 0.6939 | 59s + przerwy 0s | temp nominal | bateria 100% AC
+12:22:59 epoka 3/20 strata 0.402/0.549 val IoU 0.5499 F1 0.7096 | 59s + przerwy 0s | temp nominal | bateria 100% AC
+12:24:06 epoka 4/20 strata 0.390/0.555 val IoU 0.5382 F1 0.6998 | 58s + przerwy 0s | temp nominal | bateria 100% AC
+12:25:13 epoka 5/20 strata 0.381/0.520 val IoU 0.5559 F1 0.7146 | 59s + przerwy 0s | temp nominal | bateria 100% AC
+12:26:20 epoka 6/20 strata 0.373/0.539 val IoU 0.5433 F1 0.7041 | 58s + przerwy 0s | temp nominal | bateria 100% AC
+12:27:27 epoka 7/20 strata 0.367/0.511 val IoU 0.5648 F1 0.7219 | 58s + przerwy 0s | temp nominal | bateria 100% AC
+12:28:34 epoka 8/20 strata 0.364/0.534 val IoU 0.5529 F1 0.7121 | 58s + przerwy 0s | temp nominal | bateria 100% AC
+12:29:41 epoka 9/20 strata 0.355/0.501 val IoU 0.5784 F1 0.7329 | 58s + przerwy 0s | temp nominal | bateria 100% AC
+12:30:48 epoka 10/20 strata 0.346/0.514 val IoU 0.5725 F1 0.7282 | 59s + przerwy 0s | temp nominal | bateria 100% AC
+12:31:55 epoka 11/20 strata 0.342/0.519 val IoU 0.5751 F1 0.7302 | 58s + przerwy 0s | temp nominal | bateria 100% AC
+12:33:02 epoka 12/20 strata 0.333/0.514 val IoU 0.5689 F1 0.7252 | 58s + przerwy 0s | temp nominal | bateria 100% AC
+12:34:09 epoka 13/20 strata 0.327/0.507 val IoU 0.5757 F1 0.7307 | 59s + przerwy 0s | temp nominal | bateria 100% AC
+12:35:16 epoka 14/20 strata 0.322/0.520 val IoU 0.5724 F1 0.7280 | 59s + przerwy 0s | temp nominal | bateria 100% AC
+12:36:23 epoka 15/20 strata 0.317/0.510 val IoU 0.5771 F1 0.7319 | 59s + przerwy 0s | temp nominal | bateria 100% AC
+12:37:30 epoka 16/20 strata 0.315/0.496 val IoU 0.5863 F1 0.7392 | 59s + przerwy 0s | temp nominal | bateria 100% AC
+12:38:37 epoka 17/20 strata 0.309/0.505 val IoU 0.5789 F1 0.7333 | 58s + przerwy 0s | temp nominal | bateria 100% AC
+12:39:44 epoka 18/20 strata 0.310/0.506 val IoU 0.5826 F1 0.7362 | 59s + przerwy 0s | temp nominal | bateria 100% AC
+12:40:51 epoka 19/20 strata 0.308/0.502 val IoU 0.5839 F1 0.7373 | 59s + przerwy 0s | temp nominal | bateria 100% AC
+12:42:00 epoka 20/20 strata 0.307/0.503 val IoU 0.5832 F1 0.7368 | 59s + przerwy 0s | temp nominal | bateria 100% AC
+12:42:09 === KONIEC segformer_pretrained_seed43: test IoU 0.5716 F1 0.7274 P 0.7001 R 0.7570 (epoka 16)
